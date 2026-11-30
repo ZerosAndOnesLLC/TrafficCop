@@ -1,5 +1,7 @@
 # TrafficCop
 
+[![Discord](https://img.shields.io/badge/chat-Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/VXCQvUSk4Q)
+
 A high-performance reverse proxy and load balancer written in Rust with **100% Traefik v3 compatible configuration**. Designed to handle 750k+ requests/second with predictable latency and zero garbage collection pauses.
 
 ## Features
@@ -1029,6 +1031,12 @@ state (rate limiting, sticky sessions, health status). This is independent of Ai
 CARP-based failover: the two HA mechanisms operate at different layers. AiFw CARP
 handles IP-layer failover; TrafficCop cluster mode handles application-layer state
 sharing. They can be used together or independently.
+
+## Community
+
+Questions, ideas, or want to show what you're running TrafficCop on? Join the
+[Zeros and Ones Discord](https://discord.gg/VXCQvUSk4Q). Ask in the #help forum, or chat in #general.
+Bugs and feature requests go in [GitHub issues](https://github.com/ZerosAndOnesLLC/TrafficCop/issues). Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
 
 ## License
 
