@@ -943,6 +943,11 @@ docker run -d \
 
   Publishing the release builds `x86_64-unknown-linux-gnu` on the self-hosted `zo-local` runners and `aarch64-unknown-linux-gnu` on GitHub-hosted `ubuntu-24.04-arm`. The tarballs and `.sha256` files are uploaded to that release, and only the 10 newest releases are kept. To rebuild an existing release, run the workflow manually with its tag.
 
+- **Discord announcement**: once the upload finishes for a stable release, `release.yaml` calls
+  `discord-release.yml`, which posts the changes since the previous stable release to
+  Discord. Pre-releases aren't announced. The webhook is the `DISCORD_RELEASE_WEBHOOK`
+  repo secret. To re-announce a release, run `discord-release.yml` manually with its tag.
+
 ## Project Structure
 
 ```
